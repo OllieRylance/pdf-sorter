@@ -1,1 +1,15 @@
+# Results, made each time it runs
+/pdf_outputs/
+
+# Only the made-up contracts belong on GitHub, never real ones
+/originalPDFs/*
+!/originalPDFs/contract[1-8].pdf
+!/originalPDFs/contractTemplate.docx
+
+# Python
+__pycache__/
+.venv/
+.mypy_cache/
+
+# Editor settings
 .vscode/
